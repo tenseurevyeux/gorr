@@ -1,0 +1,17 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+blake3 = "1.8.8"
+iroh = "1.5.0"
+iroh-tickets = "1.0.0"
+ker = { path = "../ker" }
+postcard = "1.2.0"
+serde = "1.0.229"
+thiserror = "2.0.21"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
